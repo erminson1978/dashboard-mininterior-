@@ -1,0 +1,72 @@
+[
+  {
+    "dependencia": "DIRECCION DE ASUNTOS INDIGENAS, ROM Y MINORIAS",
+    "radicados": 39832,
+    "prom_dias": 381,
+    "vencidos": 31700,
+    "pct_vencidos": 79.6
+  },
+  {
+    "dependencia": "DIRECCION DE ASUNTOS PARA COMUNIDADES NEGRAS, AFROCOLOMBIANAS, RAIZALES Y PALENQUERAS",
+    "radicados": 11600,
+    "prom_dias": 206,
+    "vencidos": 8424,
+    "pct_vencidos": 72.6
+  },
+  {
+    "dependencia": "DIRECCION PARA LA DEMOCRACIA, PARTICIPACION CIUDADANA Y ACCION COMUNAL ",
+    "radicados": 2043,
+    "prom_dias": 28,
+    "vencidos": 1384,
+    "pct_vencidos": 67.7
+  },
+  {
+    "dependencia": "DIRECCION DE LA AUTORIDAD NACIONAL DE CONSULTA PREVIA",
+    "radicados": 1180,
+    "prom_dias": 14,
+    "vencidos": 309,
+    "pct_vencidos": 26.2
+  },
+  {
+    "dependencia": "DIRECCION DE DERECHOS HUMANOS",
+    "radicados": 988,
+    "prom_dias": 47,
+    "vencidos": 513,
+    "pct_vencidos": 51.9
+  },
+  {
+    "dependencia": "DIRECCION DE ASUNTOS RELIGIOSOS",
+    "radicados": 870,
+    "prom_dias": 28,
+    "vencidos": 326,
+    "pct_vencidos": 37.5
+  },
+  {
+    "dependencia": "DIRECCIÓN DE SEGURIDAD, CONVIVENCIA CIUDADANA Y GOBIERNO",
+    "radicados": 360,
+    "prom_dias": 47,
+    "vencidos": 237,
+    "pct_vencidos": 65.8
+  },
+  {
+    "dependencia": "DIRECCION JURIDICA",
+    "radicados": 354,
+    "prom_dias": 19,
+    "vencidos": 13,
+    "pct_vencidos": 3.7
+  },
+  {
+    "dependencia": "SUBDIRECCION ADMINISTRATIVA Y FINANCIERA",
+    "radicados": 166,
+    "prom_dias": 48,
+    "vencidos": 75,
+    "pct_vencidos": 45.2
+  },
+  {
+    "dependencia": "DESPACHO VICEMINISTRO PARA EL DIALOGO SOCIAL, LA IGUALDAD Y LOS DERECHOS HUMANOS",
+    "radicados": 130,
+    "prom_dias": 56,
+    "vencidos": 59,
+    "pct_vencidos": 45.4
+  }
+]
