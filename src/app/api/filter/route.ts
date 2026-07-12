@@ -1,5 +1,5 @@
 import { NextRequest, NextResponse } from 'next/server';
-import recordsData from '@/../data/records.json';
+import recordsData from '@/data/records.json';
 
 interface Record {
   radicado: string;
